@@ -72,9 +72,9 @@ export default function ChatMessage({ message }: ChatMessageProps) {
       className={`flex flex-col gap-1.5 ${isUser ? "items-end" : "items-start"}`}
     >
       <div
-        className={`max-w-[92%] rounded-2xl px-3.5 py-2.5 text-sm leading-relaxed ${
+        className={`max-w-[92%] rounded-lg px-3.5 py-2.5 text-sm leading-relaxed ${
           isUser
-            ? "bg-primary text-primary-foreground"
+            ? "bg-zinc-50 text-zinc-950"
             : "border border-border bg-card text-foreground"
         }`}
       >
@@ -98,9 +98,9 @@ export default function ChatMessage({ message }: ChatMessageProps) {
           )
         ) : message.pending ? (
           <span className="inline-flex items-center gap-1 text-muted">
-            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-secondary" />
-            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-secondary [animation-delay:150ms]" />
-            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-secondary [animation-delay:300ms]" />
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-zinc-500" />
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-zinc-500 [animation-delay:150ms]" />
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-zinc-500 [animation-delay:300ms]" />
           </span>
         ) : null}
       </div>

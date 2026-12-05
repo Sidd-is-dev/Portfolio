@@ -60,16 +60,17 @@ export default function ChatWidget() {
 
       <button
         type="button"
+        hidden={open}
         aria-expanded={open}
         aria-controls="portfolio-chat-panel"
         onClick={() => (open ? handleClose() : setOpen(true))}
-        className="fixed right-4 bottom-4 z-50 inline-flex items-center gap-2 rounded-2xl bg-primary px-4 py-3 text-sm font-medium text-primary-foreground shadow-[var(--glow-primary)] transition-colors hover:bg-primary-hover md:right-6 md:bottom-6"
+        className="fixed right-4 bottom-4 z-50 inline-flex items-center gap-2 rounded-md border border-white/10 bg-zinc-900 px-4 py-3 text-sm font-medium text-zinc-100 shadow-none transition-colors hover:border-white/25 md:right-6 md:bottom-6"
       >
         <span className="relative flex h-2 w-2">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-success opacity-60" />
-          <span className="relative inline-flex h-2 w-2 rounded-full bg-success" />
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60" />
+          <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
         </span>
-        {open ? "Close" : "Ask AI"}
+        Ask AI
       </button>
     </>
   );

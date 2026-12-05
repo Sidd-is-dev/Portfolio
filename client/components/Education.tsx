@@ -8,24 +8,23 @@ export default function Education() {
     >
       <div className="site-container space-y-8">
         <div className="space-y-2">
-          <p className="font-mono text-xs uppercase tracking-widest text-secondary">
-            Education
+          <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
+            04 / Education
           </p>
-          <h2 className="text-2xl sm:text-3xl">Academic Background</h2>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="border-t border-white/5">
           {EDUCATION.map((edu) => (
-            <article key={edu.degree} className="surface-card p-6">
-              <div className="flex items-start justify-between gap-4">
-                <h3 className="text-lg text-foreground">{edu.degree}</h3>
-                <span className="shrink-0 rounded-full border border-border bg-surface px-3 py-1 font-mono text-xs text-secondary">
-                  {edu.year}
-                </span>
+            <article
+              key={edu.degree}
+              className="grid gap-2 border-b border-white/5 py-4 sm:grid-cols-[1fr_auto]"
+            >
+              <div>
+                <h3 className="text-base text-foreground">{edu.degree}</h3>
+                <p className="mt-1 text-sm text-zinc-400">{edu.institution}</p>
               </div>
-              <p className="mt-2 text-sm text-muted">{edu.institution}</p>
-              <p className="mt-4 font-mono text-xs font-medium text-success">
-                Score: {edu.score}
+              <p className="shrink-0 font-mono text-xs text-zinc-500 sm:text-right">
+                {edu.year} · {edu.score}
               </p>
             </article>
           ))}

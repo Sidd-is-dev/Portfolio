@@ -11,13 +11,12 @@ import ChatWidget from "@/components/chat/ChatWidget";
 export default function HomePage() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-background text-foreground">
-      {/* Midnight Studio ambient radial accents */}
+      {/* Single restrained atmospheric glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
       >
-        <div className="absolute -top-32 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-primary/15 blur-[130px]" />
-        <div className="absolute top-[38%] -right-40 h-[320px] w-[320px] rounded-full bg-secondary/10 blur-[120px]" />
+        <div className="absolute -top-72 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.06),transparent_50%)]" />
       </div>
 
       {/* Sticky Glass Navigation */}
