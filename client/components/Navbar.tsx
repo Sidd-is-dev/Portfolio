@@ -6,7 +6,7 @@ export default function Navbar() {
       <div className="site-container">
         <nav
           aria-label="Primary navigation"
-          className="flex h-16 items-center justify-between"
+          className="flex h-14 items-center justify-between"
         >
           <a
             href="#top"

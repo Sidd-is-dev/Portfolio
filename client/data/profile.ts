@@ -12,5 +12,5 @@ export const PROFILE = {
     portfolio: "https://personal-portfolio-siddhant.vercel.app/",
     resume: "/SIDDHANT_MISHRA_FSD.pdf",
   },
-  profileImage: "/Siddhant_Mishra_DP.jpeg",
+  profileImage: "/Siddhant_Mishra_DP.png",
 };
