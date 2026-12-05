@@ -28,12 +28,6 @@ export default function Navbar() {
             ))}
           </ul>
 
-          <a
-            href="#contact"
-            className="rounded-md border border-white/10 px-3.5 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-white/20 hover:bg-white/5"
-          >
-            Get in Touch
-          </a>
         </nav>
       </div>
     </header>

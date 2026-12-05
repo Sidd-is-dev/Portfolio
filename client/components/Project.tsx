@@ -9,16 +9,15 @@ export default function Projects() {
       <div className="site-container space-y-8">
         <div className="space-y-2">
           <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
-            01 / Projects
+            02 / Projects
           </p>
-          <h2 className="text-2xl sm:text-3xl">Selected Work</h2>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="space-y-4">
           {PROJECTS.map((project) => (
             <article
               key={project.name}
-              className="group flex flex-col justify-between rounded-lg border border-white/10 bg-zinc-900/40 p-5 transition-colors hover:border-white/20"
+              className="group rounded-lg border border-white/10 bg-zinc-900/40 p-6 transition-colors hover:border-white/20"
             >
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-3">
@@ -36,14 +35,9 @@ export default function Projects() {
                   </a>
                 </div>
 
-                <ul className="space-y-2.5 text-sm leading-relaxed text-muted">
-                  {project.highlights.map((point) => (
-                    <li key={point} className="flex items-start gap-2.5">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-600" />
-                      <span>{point}</span>
-                    </li>
-                  ))}
-                </ul>
+                <p className="max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+                  {project.highlights.slice(0, 2).join(" ")}
+                </p>
               </div>
 
               <div className="mt-6 flex flex-wrap gap-2 border-t border-border/70 pt-4">

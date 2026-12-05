@@ -1,6 +1,6 @@
 export const SKILL_GROUPS = [
   {
-    category: "Programming Languages",
+    category: "Languages",
     items: ["JavaScript", "TypeScript"],
   },
   {
@@ -8,19 +8,11 @@ export const SKILL_GROUPS = [
     items: ["HTML", "CSS", "React.js", "Next.js", "Tailwind CSS"],
   },
   {
-    category: "Backend",
-    items: ["Node.js", "Express.js", "REST APIs"],
+    category: "Backend & DB",
+    items: ["Node.js", "Express.js", "REST APIs", "MongoDB"],
   },
   {
-    category: "Database",
-    items: ["MongoDB"],
-  },
-  {
-    category: "Real-time",
-    items: ["Socket.IO"],
-  },
-  {
-    category: "Tools",
-    items: ["Git", "GitHub", "Postman", "VS Code"],
+    category: "Real-time & Tools",
+    items: ["Socket.IO", "Git", "GitHub", "Postman", "VS Code"],
   },
 ];

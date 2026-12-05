@@ -64,7 +64,7 @@ export default function ChatWidget() {
         aria-expanded={open}
         aria-controls="portfolio-chat-panel"
         onClick={() => (open ? handleClose() : setOpen(true))}
-        className="fixed right-4 bottom-4 z-50 inline-flex items-center gap-2 rounded-md bg-zinc-50 px-4 py-3 text-sm font-medium text-zinc-950 shadow-none transition-colors hover:bg-zinc-200 md:right-6 md:bottom-6"
+        className="fixed right-4 bottom-4 z-50 inline-flex items-center gap-2 rounded-md border border-white/10 bg-zinc-900 px-4 py-3 text-sm font-medium text-zinc-100 shadow-none transition-colors hover:border-white/25 md:right-6 md:bottom-6"
       >
         <span className="relative flex h-2 w-2">
           <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60" />
