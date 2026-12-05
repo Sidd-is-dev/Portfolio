@@ -8,67 +8,36 @@
   color-scheme: dark;
 
   /* Backgrounds */
-  --background: #0b1020;
-  --surface: #111a2e;
-  --card: #172238;
-  --card-hover: #1d2a43;
+  --background: #09090b;
+  --surface: #111113;
+  --card: #111113;
+  --card-hover: #18181b;
 
   /* Text */
-  --foreground: #f4f7fb;
-  --muted: #a4b0c3;
-  --subtle: #77869d;
+  --foreground: #fafafa;
+  --muted: #a1a1aa;
+  --subtle: #71717a;
 
   /* Brand colors */
-  --primary: #8b5cf6;
-  --primary-hover: #7c3aed;
-  --primary-foreground: #ffffff;
+  --primary: #fafafa;
+  --primary-hover: #e4e4e7;
+  --primary-foreground: #09090b;
 
-  --secondary: #38bdf8;
-  --success: #34d399;
+  --secondary: #a1a1aa;
+  --success: #10b981;
 
   /* UI */
-  --border: #26344d;
-  --input: #172238;
-  --ring: #8b5cf6;
+  --border: rgba(255, 255, 255, 0.08);
+  --input: #111113;
+  --ring: #fafafa;
 
   /* Effects */
-  --shadow-card: 0 8px 30px rgb(0 0 0 / 20%);
-  --glow-primary: 0 0 30px rgb(139 92 246 / 15%);
+  --shadow-card: none;
+  --glow-primary: none;
 
   /* Layout */
-  --container-width: 1200px;
+  --container-width: 768px;
   --section-spacing: 6rem;
-}
-
-/* =========================================
-   2. LIGHT THEME
-========================================= */
-
-.light {
-  color-scheme: light;
-
-  --background: #f7f8fc;
-  --surface: #ffffff;
-  --card: #ffffff;
-  --card-hover: #f0edfa;
-
-  --foreground: #151827;
-  --muted: #5f687a;
-  --subtle: #818a9b;
-
-  --primary: #7045db;
-  --primary-hover: #5e35c6;
-  --primary-foreground: #ffffff;
-
-  --secondary: #0284c7;
-  --success: #059669;
-
-  --border: #e2e5ef;
-  --input: #ffffff;
-  --ring: #7045db;
-
-  --shadow-card: 0 8px 30px rgb(20 25 50 / 6%);
-  --glow-primary: 0 0 30px rgb(112 69 219 / 8%);
 }
 
 /* =========================================
@@ -182,24 +151,16 @@
   .surface-card {
     background: var(--card);
     border: 1px solid var(--border);
-    border-radius: 1rem;
-    box-shadow: var(--shadow-card);
+    border-radius: 0.75rem;
+    box-shadow: none;
     transition:
       border-color 200ms ease,
-      background-color 200ms ease,
-      transform 200ms ease;
+      background-color 200ms ease;
   }
 
   .surface-card:hover {
     background: var(--card-hover);
-    border-color: var(--primary);
-  }
-
-  .text-gradient {
-    background: linear-gradient(120deg, var(--primary), var(--secondary));
-    background-clip: text;
-    -webkit-background-clip: text;
-    color: transparent;
+    border-color: rgba(255, 255, 255, 0.2);
   }
 
   .glass-effect {

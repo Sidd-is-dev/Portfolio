@@ -66,11 +66,11 @@ export default function ChatPanel({
       role="dialog"
       aria-modal="true"
       aria-label="Ask about Siddhant"
-      className="glass-effect fixed inset-x-0 bottom-0 z-50 flex h-[min(85vh,640px)] flex-col overflow-hidden rounded-t-2xl border-t border-border shadow-[var(--shadow-card)] md:inset-x-auto md:right-6 md:bottom-24 md:h-[min(70vh,560px)] md:w-[400px] md:rounded-2xl md:border"
+      className="fixed inset-x-0 bottom-0 z-50 flex h-[min(85vh,640px)] flex-col overflow-hidden rounded-t-lg border-t border-white/10 bg-zinc-950/95 shadow-none backdrop-blur-md md:inset-x-auto md:right-6 md:bottom-24 md:h-[min(70vh,560px)] md:w-[400px] md:rounded-lg md:border"
     >
       <header className="flex items-center justify-between gap-3 border-b border-border/70 px-4 py-3">
         <div className="min-w-0 space-y-0.5">
-          <p className="font-mono text-[10px] uppercase tracking-widest text-secondary">
+          <p className="font-mono text-[10px] uppercase tracking-widest text-zinc-500">
             Portfolio Assistant
           </p>
           <h2 className="truncate text-sm font-semibold text-foreground">
@@ -132,7 +132,7 @@ export default function ChatPanel({
           submit();
         }}
       >
-        <div className="flex items-end gap-2 rounded-xl border border-border bg-input p-2">
+        <div className="flex items-end gap-2 rounded-md border border-white/10 bg-zinc-900/40 p-2">
           <textarea
             ref={inputRef}
             value={draft}
@@ -148,7 +148,7 @@ export default function ChatPanel({
             <button
               type="button"
               onClick={onStop}
-              className="rounded-lg border border-border bg-surface px-3 py-2 text-xs font-medium text-foreground transition-colors hover:border-primary"
+              className="rounded-md border border-white/10 px-3 py-2 text-xs font-medium text-foreground transition-colors hover:border-white/20"
             >
               Stop
             </button>
@@ -156,7 +156,7 @@ export default function ChatPanel({
             <button
               type="submit"
               disabled={draft.trim().length < 2}
-              className="rounded-lg bg-primary px-3 py-2 text-xs font-medium text-primary-foreground transition-colors hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-40"
+              className="rounded-md bg-zinc-50 px-3 py-2 text-xs font-medium text-zinc-950 transition-colors hover:bg-zinc-200 disabled:cursor-not-allowed disabled:opacity-40"
             >
               Send
             </button>

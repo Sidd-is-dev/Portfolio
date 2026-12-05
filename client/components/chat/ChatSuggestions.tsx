@@ -25,7 +25,7 @@ export default function ChatSuggestions({
             type="button"
             disabled={disabled}
             onClick={() => onSelect(prompt)}
-            className="rounded-xl border border-border bg-surface px-3.5 py-2.5 text-left text-sm text-muted transition-colors hover:border-primary hover:bg-card hover:text-foreground disabled:cursor-not-allowed disabled:opacity-50"
+            className="rounded-md border border-white/10 bg-zinc-900/40 px-3.5 py-2.5 text-left text-sm text-zinc-400 transition-colors hover:border-white/20 hover:text-zinc-50 disabled:cursor-not-allowed disabled:opacity-50"
           >
             {prompt}
           </button>
