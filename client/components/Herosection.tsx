@@ -4,7 +4,7 @@ import { PROFILE } from "@/data/profile";
 export default function HeroSection() {
   return (
     <section className="pb-24 pt-20 sm:pt-24">
-      <div className="site-container grid grid-cols-1 items-center gap-10 md:grid-cols-[60%_40%] md:gap-0">
+      <div className="site-container items-center grid grid-cols-1 gap-10 md:grid-cols-[60%_40%] md:gap-0">
         <div className="order-2 space-y-7 md:order-1">
           <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-zinc-400">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
@@ -67,16 +67,16 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div className="relative order-1 h-72 w-full overflow-hidden rounded-lg bg-zinc-900/40 sm:h-80 md:order-2 md:h-96">
+        <div className="relative order-1 h-72 w-full overflow-hidden rounded-lg  sm:h-80 md:order-2 md:h-96">
           <Image
             src={PROFILE.profileImage}
             alt={`${PROFILE.name} — ${PROFILE.role}`}
             fill
             priority
             sizes="(max-width: 768px) 100vw, 40vw"
-            className="object-contain object-top"
+            className="object-cover md:object-contain object-top"
           />
-          <div className="absolute inset-0 bg-zinc-950/10" />
+          <div className="absolute inset-" />
         </div>
       </div>
     </section>
