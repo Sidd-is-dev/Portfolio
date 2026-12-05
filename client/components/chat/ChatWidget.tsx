@@ -60,6 +60,7 @@ export default function ChatWidget() {
 
       <button
         type="button"
+        hidden={open}
         aria-expanded={open}
         aria-controls="portfolio-chat-panel"
         onClick={() => (open ? handleClose() : setOpen(true))}
@@ -69,7 +70,7 @@ export default function ChatWidget() {
           <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-success opacity-60" />
           <span className="relative inline-flex h-2 w-2 rounded-full bg-success" />
         </span>
-        {open ? "Close" : "Ask AI"}
+        Ask AI
       </button>
     </>
   );
