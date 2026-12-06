@@ -8,9 +8,15 @@ export default function HeroSection() {
     <section className="py-8 sm:py-20">
       <div className="site-container items-center grid grid-cols-1 gap-10 md:grid-cols-[60%_40%] md:gap-0">
         <div className="order-2 space-y-7 md:order-1">
-          <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-zinc-400">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            <span>{PROFILE.location}</span>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-xs uppercase tracking-widest text-zinc-400">
+            <span className="inline-flex items-center gap-2">
+              <LinkIcon name="location" className="h-4 w-4 text-zinc-500" />
+              {PROFILE.location}
+            </span>
+            <span className="inline-flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              Currently at Classy Endeavors
+            </span>
           </div>
 
           <div className="space-y-3">

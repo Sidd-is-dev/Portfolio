@@ -49,7 +49,7 @@ export default function Contact() {
               <LinkIcon name="linkedin" />
               LinkedIn
             </a>
-            <a
+            {/* <a
               href={PROFILE.links.instagram}
               target="_blank"
               rel="noreferrer"
@@ -57,7 +57,7 @@ export default function Contact() {
             >
               <LinkIcon name="instagram" />
               Instagram
-            </a>
+            </a> */}
           </div>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import { EDUCATION } from "@/data/education";
+import LinkIcon from "@/components/LinkIcon";
 
 export default function Education() {
   return (
@@ -20,7 +21,10 @@ export default function Education() {
               className="grid gap-2 border-b border-white/5 py-4 sm:grid-cols-[1fr_auto]"
             >
               <div>
-                <h3 className="text-base text-foreground">{edu.degree}</h3>
+                <h3 className="inline-flex items-center gap-2 text-base text-foreground">
+                  <LinkIcon name="education" className="h-4 w-4 text-zinc-500" />
+                  {edu.degree}
+                </h3>
                 <p className="mt-1 text-sm text-zinc-400">{edu.institution}</p>
               </div>
               <p className="shrink-0 font-mono text-xs text-zinc-500 sm:text-right">

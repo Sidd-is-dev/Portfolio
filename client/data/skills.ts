@@ -5,7 +5,7 @@ export const SKILL_GROUPS = [
   },
   {
     category: "Frontend",
-    items: ["HTML", "CSS", "React.js", "Next.js", "Tailwind CSS"],
+    items: ["React.js", "Next.js", "Tailwind CSS"],
   },
   {
     category: "Backend & DB",
@@ -13,7 +13,7 @@ export const SKILL_GROUPS = [
   },
   {
     category: "Real-time & Tools",
-    items: ["Socket.IO", "Git", "GitHub", "Postman", "VS Code"],
+    items: [ "Git & GitHub", "Postman", "Socket.IO"],
   },
   {
     category: "AI & GenAI",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PROJECTS } from "@/data/projects";
+import LinkIcon from "@/components/LinkIcon";
 
 export default function Projects() {
   return (
@@ -25,10 +26,19 @@ export default function Projects() {
                 <div className="space-y-4">
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="text-xl text-foreground">{project.name}</h3>
-                    <span className="shrink-0 font-mono text-xs text-zinc-500 transition-colors group-hover:text-zinc-200">
-                      View project
+                    <span className="inline-flex shrink-0 items-center gap-1.5 font-mono text-xs text-zinc-500 transition-colors group-hover:text-zinc-200">
+                      Case Study
+                      <LinkIcon name="external" className="h-3.5 w-3.5" />
                     </span>
                   </div>
+
+                  <p className="inline-flex items-center gap-2 font-mono text-xs text-zinc-500">
+                    <LinkIcon
+                      name={project.category === "marketing" ? "layout" : "layers"}
+                      className="h-4 w-4"
+                    />
+                    {project.category === "marketing" ? "Marketing site" : "Web application"}
+                  </p>
 
                   <p className="max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">
                     {project.summary}
