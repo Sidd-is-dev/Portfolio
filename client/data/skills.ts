@@ -13,7 +13,7 @@ export const SKILL_GROUPS = [
   },
   {
     category: "Real-time & Tools",
-    items: ["Socket.IO", "Git & GitHub", "Postman"],
+    items: [ "Git & GitHub", "Postman", "Socket.IO"],
   },
   {
     category: "AI & GenAI",
