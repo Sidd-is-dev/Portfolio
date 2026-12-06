@@ -15,4 +15,15 @@ export const SKILL_GROUPS = [
     category: "Real-time & Tools",
     items: ["Socket.IO", "Git", "GitHub", "Postman", "VS Code"],
   },
+  {
+    category: "AI & GenAI",
+    items: [
+      "RAG",
+      "Vector Search",
+      "Embeddings",
+      "LLM APIs",
+      "Prompt Engineering",
+      "SSE Streaming",
+    ],
+  },
 ];
