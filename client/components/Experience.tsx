@@ -4,7 +4,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="section-spacing border-t border-border/60"
+      className="section-spacing border-t border-border/60 py-8 sm:py-20"
     >
       <div className="site-container space-y-8">
         <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">

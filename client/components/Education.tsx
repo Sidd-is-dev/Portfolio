@@ -4,7 +4,7 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="section-spacing border-t border-border/60"
+      className="section-spacing border-t border-border/60 py-8 sm:py-20"
     >
       <div className="site-container space-y-8">
         <div className="space-y-2">

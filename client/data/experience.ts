@@ -1,7 +1,7 @@
 export const EXPERIENCE = [
   {
     company: "Classy Endeavors",
-    role: "Full Stack Developer Intern",
+    role: "Full Stack Developer",
     period: "March 2026 – Present",
     highlights: [
       "Developed and enhanced responsive web application interfaces using React.js, Next.js, TypeScript, and Tailwind CSS.",
