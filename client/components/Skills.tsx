@@ -2,7 +2,7 @@ import { SKILL_GROUPS } from "@/data/skills";
 
 export default function Skills() {
   return (
-    <section id="skills" className="section-spacing border-t border-border/60">
+    <section id="skills" className="py-5 sm:py-20 section-spacing border-t border-border/60">
       <div className="site-container space-y-8">
         <div className="space-y-2">
           <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">

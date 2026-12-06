@@ -3,7 +3,7 @@ import { PROFILE } from "@/data/profile";
 
 export default function HeroSection() {
   return (
-    <section className="pb-24 pt-20 sm:pt-24">
+    <section className="py-5 sm:py-20">
       <div className="site-container items-center grid grid-cols-1 gap-10 md:grid-cols-[60%_40%] md:gap-0">
         <div className="order-2 space-y-7 md:order-1">
           <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-zinc-400">
