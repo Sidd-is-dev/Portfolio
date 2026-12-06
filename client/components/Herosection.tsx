@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { PROFILE } from "@/data/profile";
+import LinkIcon from "@/components/LinkIcon";
 
 export default function HeroSection() {
   return (
@@ -27,16 +28,18 @@ export default function HeroSection() {
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <a
               href="#projects"
-              className="rounded-md bg-zinc-50 px-5 py-2.5 text-sm font-medium text-zinc-950 transition-colors hover:bg-zinc-200"
+              className="inline-flex items-center gap-2 rounded-md bg-zinc-50 px-5 py-2.5 text-sm font-medium text-zinc-950 transition-colors hover:bg-zinc-200"
             >
+              <LinkIcon name="projects" />
               View Projects
             </a>
             <a
               href={PROFILE.links.resume}
               target="_blank"
               rel="noreferrer"
-              className="rounded-md border border-white/10 px-5 py-2.5 text-sm font-medium text-zinc-50 transition-colors hover:border-white/20 hover:bg-white/5"
+              className="inline-flex items-center gap-2 rounded-md border border-white/10 px-5 py-2.5 text-sm font-medium text-zinc-50 transition-colors hover:border-white/20 hover:bg-white/5"
             >
+              <LinkIcon name="resume" />
               Resume
             </a>
           </div>
@@ -46,22 +49,25 @@ export default function HeroSection() {
               href={PROFILE.links.github}
               target="_blank"
               rel="noreferrer"
-              className="transition-colors hover:text-zinc-100"
+              className="inline-flex items-center gap-2 transition-colors hover:text-zinc-100"
             >
+              <LinkIcon name="github" />
               GitHub
             </a>
             <a
               href={PROFILE.links.linkedin}
               target="_blank"
               rel="noreferrer"
-              className="transition-colors hover:text-zinc-100"
+              className="inline-flex items-center gap-2 transition-colors hover:text-zinc-100"
             >
+              <LinkIcon name="linkedin" />
               LinkedIn
             </a>
             <a
               href={PROFILE.links.email}
-              className="transition-colors hover:text-zinc-100"
+              className="inline-flex items-center gap-2 transition-colors hover:text-zinc-100"
             >
+              <LinkIcon name="email" />
               Email
             </a>
           </div>
