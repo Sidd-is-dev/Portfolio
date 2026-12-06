@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { NAV_ITEMS } from "@/data/navbar";
 
 export default function Navbar() {
@@ -8,22 +9,22 @@ export default function Navbar() {
           aria-label="Primary navigation"
           className="flex h-14 items-center justify-between"
         >
-          <a
-            href="#top"
+          <Link
+            href="/#top"
             className="font-mono text-sm font-semibold tracking-tight text-foreground"
           >
-            siddhant<span className="text-muted">.dev</span>
-          </a>
+            Siddhant<span className="text-muted">.Developer</span>
+          </Link>
 
           <ul className="hidden items-center gap-7 text-sm text-muted md:flex">
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
-                <a
-                  href={item.href}
+                <Link
+                  href={`/${item.href}`}
                   className="transition-colors hover:text-foreground"
                 >
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
