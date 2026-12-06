@@ -5,7 +5,8 @@ export type LinkIconName =
   | "linkedin"
   | "email"
   | "instagram"
-  | "phone";
+  | "phone"
+  | "ai";
 
 type LinkIconProps = {
   name: LinkIconName;
@@ -67,6 +68,14 @@ export default function LinkIcon({ name, className = "h-4 w-4" }: LinkIconProps)
       return (
         <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
           <path d="M7.1 3.75h2.4l1.2 4.1-1.8 1.8a15 15 0 0 0 5.45 5.45l1.8-1.8 4.1 1.2v2.4a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 5.1 5.95a2 2 0 0 1 2-2.2Z" />
+        </svg>
+      );
+    case "ai":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m12 3 1.75 5.25L19 10l-5.25 1.75L12 17l-1.75-5.25L5 10l5.25-1.75L12 3Z" />
+          <path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z" />
+          <path d="m5 2 .7 1.3L7 4l-1.3.7L5 6l-.7-1.3L3 4l1.3-.7L5 2Z" />
         </svg>
       );
   }

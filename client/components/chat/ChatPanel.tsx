@@ -1,5 +1,6 @@
 "use client";
 
+import LinkIcon from "@/components/LinkIcon";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import type { UiChatMessage } from "@/hooks/usePortfolioChat";
 import ChatMessage from "./ChatMessage";
@@ -69,13 +70,11 @@ export default function ChatPanel({
       className="fixed inset-x-0 bottom-0 z-50 flex h-[min(85vh,640px)] flex-col overflow-hidden rounded-t-lg border-t border-white/10 bg-zinc-950/95 shadow-none backdrop-blur-md md:inset-x-auto md:right-6 md:bottom-24 md:h-[min(70vh,560px)] md:w-[400px] md:rounded-lg md:border"
     >
       <header className="flex items-center justify-between gap-3 border-b border-border/70 px-4 py-3">
-        <div className="min-w-0 space-y-0.5">
-          <p className="font-mono text-[10px] uppercase tracking-widest text-zinc-500">
+        <div className="min-w-0 space-y-0.5 gap-2 flex ">
+           <LinkIcon name="ai" />
+           <p className="font-mono text-[10px] uppercase tracking-widest text-zinc-500">
             Portfolio Assistant
           </p>
-          <h2 className="truncate text-sm font-semibold text-foreground">
-            Ask about Siddhant
-          </h2>
         </div>
 
         <div className="flex shrink-0 items-center gap-1">
