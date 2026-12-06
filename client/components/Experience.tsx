@@ -29,7 +29,7 @@ export default function Experience() {
                 </span>
               </div>
 
-              <ul className="space-y-2 text-sm leading-relaxed text-zinc-400">
+              <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-400">
                 {item.highlights.map((point) => (
                   <li key={point}>{point}</li>
                 ))}

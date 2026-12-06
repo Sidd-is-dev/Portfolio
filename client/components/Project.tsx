@@ -26,7 +26,7 @@ export default function Projects() {
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="text-xl text-foreground">{project.name}</h3>
                     <span className="shrink-0 font-mono text-xs text-zinc-500 transition-colors group-hover:text-zinc-200">
-                      View project
+                      Case Study
                     </span>
                   </div>
 

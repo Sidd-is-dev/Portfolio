@@ -4,11 +4,11 @@ export const EXPERIENCE = [
     role: "Full Stack Developer",
     period: "March 2026 – Present",
     highlights: [
-      "Developed and enhanced responsive web application interfaces using React.js, Next.js, TypeScript, and Tailwind CSS.",
-      "Integrated REST APIs with frontend components and worked with MongoDB-backed application workflows.",
-      "Contributed to real-time application features using Socket.IO and event-driven communication.",
-      "Debugged existing application issues, implemented fixes, and collaborated with team members through Git/GitHub workflows.",
-      "Improved website SEO through metadata optimization and on-page enhancements.",
+      "Built responsive web interfaces and reusable components with React, Next.js, TypeScript, and Tailwind CSS.",
+      "Integrated REST APIs with React components and MongoDB-backed workflows across application features.",
+      "Delivered real-time application features using Socket.IO and event-driven communication.",
+      "Diagnosed and fixed issues in an existing codebase, collaborating through Git and GitHub workflows.",
+      "Improved organic search foundations through metadata, semantic structure, and on-page SEO optimization.",
     ],
   },
 ];
