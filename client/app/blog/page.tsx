@@ -29,9 +29,6 @@ export default function BlogPage() {
             Thoughts on software, product details, and the small decisions that
             make the web a little better.
           </p>
-          <p className="mt-5 font-mono text-[11px] uppercase tracking-widest text-zinc-600">
-            Sample posts — content will be updated
-          </p>
         </header>
 
         <section aria-label="Blog posts" className="mt-12 border-t border-white/10">

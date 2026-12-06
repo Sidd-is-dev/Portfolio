@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import ChatWidget from "@/components/chat/ChatWidget";
@@ -126,6 +127,22 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                       ) : null}
                       <code>{block.code}</code>
                     </pre>
+                  );
+                case "image":
+                  return (
+                    <figure key={index} className="space-y-3">
+                      <Image
+                        src={block.src}
+                        alt={block.alt}
+                        width={1400}
+                        height={788}
+                        sizes="(max-width: 768px) 100vw, 768px"
+                        className="h-auto w-full rounded-lg border border-white/10"
+                      />
+                      <figcaption className="text-center font-mono text-xs leading-relaxed text-zinc-500">
+                        {block.caption}
+                      </figcaption>
+                    </figure>
                   );
               }
             })}
