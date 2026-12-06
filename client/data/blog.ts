@@ -20,7 +20,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "what-happens-when-you-send-a-prompt",
     title: "What happens when you send a prompt to an LLM",
-    date: "2026-12-06",
+    date: "2026-11-09",
     summary:
       "A walk through the pipeline from your text to the next token, step by step.",
     tags: ["ai", "llm", "fundamentals"],
@@ -68,7 +68,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "ai-models-llms-and-genai",
     title: "AI models, LLMs, and GenAI: how they relate",
-    date: "2026-12-03",
+    date: "2026-11-01",
     summary: "The three terms people often mix up, explained by what each one covers.",
     tags: ["ai", "fundamentals", "llm"],
     readingTime: "4 min read",
@@ -107,7 +107,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "openai-chatgpt-and-gpt-models",
     title: "OpenAI, ChatGPT, and GPT models: what's the difference",
-    date: "2026-12-04",
+    date: "2026-11-05",
     summary:
       "Three names that often get used interchangeably, and what each one actually refers to.",
     tags: ["ai", "fundamentals", "openai"],
@@ -147,7 +147,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "inside-the-transformer",
     title: "Inside the transformer: tokens, attention, and training",
-    date: "2026-12-08",
+    date: "2026-11-13",
     summary:
       "How text becomes embeddings, how attention connects tokens, and how training improves the model.",
     tags: ["ai", "llm", "transformers"],
@@ -180,7 +180,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "genai-beyond-text",
     title: "GenAI beyond text: diffusion, audio, and multimodal models",
-    date: "2026-12-09",
+    date: "2026-11-17",
     summary:
       "How image, video, audio, and multimodal models differ from text LLMs.",
     tags: ["ai", "genai", "diffusion"],
@@ -211,7 +211,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "llms-as-orchestrators",
     title: "How LLMs and GenAI work together in AI apps",
-    date: "2026-12-10",
+    date: "2026-11-21",
     summary:
       "Why the LLM acts as the orchestrator while specialized generative models act as tools.",
     tags: ["ai", "llm", "architecture"],

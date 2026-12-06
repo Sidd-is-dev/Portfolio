@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import ChatWidget from "@/components/chat/ChatWidget";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -29,17 +30,31 @@ export async function generateMetadata({
   };
 }
 
-export default async function BlogPostPage({ params }: BlogPostPageProps) {
+export default function BlogPostPage({ params }: BlogPostPageProps) {
+  return (
+    <div className="relative min-h-screen overflow-x-clip bg-background text-foreground">
+      <Navbar />
+
+      <main>
+        <Suspense fallback={<BlogPostFallback />}>
+          <BlogPostContent params={params} />
+        </Suspense>
+      </main>
+
+      <Footer />
+      <ChatWidget />
+    </div>
+  );
+}
+
+async function BlogPostContent({ params }: BlogPostPageProps) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
 
   if (!post) notFound();
 
   return (
-    <div className="relative min-h-screen overflow-x-clip bg-background text-foreground">
-      <Navbar />
-
-      <main className="site-container min-h-[70vh] py-12 sm:py-20">
+    <section className="site-container min-h-[70vh] py-12 sm:py-20">
         <Link
           href="/blog"
           className="font-mono text-xs uppercase tracking-widest text-zinc-500 transition-colors hover:text-zinc-100"
@@ -157,10 +172,22 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </Link>
           </footer>
         </article>
-      </main>
+    </section>
+  );
+}
 
-      <Footer />
-      <ChatWidget />
-    </div>
+function BlogPostFallback() {
+  return (
+    <section
+      aria-busy="true"
+      className="site-container min-h-[70vh] py-12 sm:py-20"
+    >
+      <p
+        role="status"
+        className="font-mono text-xs uppercase tracking-widest text-zinc-500"
+      >
+        Loading article...
+      </p>
+    </section>
   );
 }
