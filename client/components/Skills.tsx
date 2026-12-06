@@ -3,7 +3,6 @@ import LinkIcon, { type LinkIconName } from "@/components/LinkIcon";
 import {
   siExpress,
   siGit,
-  siGithub,
   siJavascript,
   siMongodb,
   siNextdotjs,
@@ -39,7 +38,7 @@ const BRAND_ICONS: Record<string, SimpleIcon> = {
 };
 
 const CONCEPT_ICONS: Record<string, LinkIconName> = {
-  "REST APIs": "external",
+  "REST APIs": "code",
   RAG: "ai",
   "Vector Search": "database",
   Embeddings: "layers",
