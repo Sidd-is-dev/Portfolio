@@ -7,6 +7,7 @@ import ChatWidget from "@/components/chat/ChatWidget";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { getProject, PROJECTS } from "@/data/projects";
+import LinkIcon from "@/components/LinkIcon";
 
 type ProjectPageProps = {
   params: Promise<{ slug: string }>;
@@ -80,8 +81,9 @@ async function ProjectContent({ params }: ProjectPageProps) {
             rel="noreferrer"
             className="inline-flex items-center gap-2 text-sm text-zinc-100 underline decoration-white/30 underline-offset-4 transition-colors hover:decoration-white"
           >
+            <LinkIcon name="globe" className="h-4 w-4" />
             Visit live site
-            <span aria-hidden="true">↗</span>
+            <LinkIcon name="external" className="h-3.5 w-3.5" />
           </a>
         </header>
 
@@ -136,10 +138,7 @@ async function ProjectContent({ params }: ProjectPageProps) {
           <ul className="space-y-3 text-sm leading-relaxed text-zinc-300 sm:text-base">
             {project.caseStudy.built.map((item) => (
               <li key={item} className="flex gap-3">
-                <span
-                  aria-hidden="true"
-                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-500"
-                />
+                <LinkIcon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-zinc-500" />
                 <span>{item}</span>
               </li>
             ))}

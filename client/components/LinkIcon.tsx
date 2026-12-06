@@ -6,7 +6,18 @@ export type LinkIconName =
   | "email"
   | "instagram"
   | "phone"
-  | "ai";
+  | "ai"
+  | "location"
+  | "company"
+  | "globe"
+  | "layout"
+  | "layers"
+  | "external"
+  | "check"
+  | "code"
+  | "database"
+  | "tools"
+  | "education";
 
 type LinkIconProps = {
   name: LinkIconName;
@@ -76,6 +87,80 @@ export default function LinkIcon({ name, className = "h-4 w-4" }: LinkIconProps)
           <path d="m12 3 1.75 5.25L19 10l-5.25 1.75L12 17l-1.75-5.25L5 10l5.25-1.75L12 3Z" />
           <path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z" />
           <path d="m5 2 .7 1.3L7 4l-1.3.7L5 6l-.7-1.3L3 4l1.3-.7L5 2Z" />
+        </svg>
+      );
+    case "location":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" />
+          <circle cx="12" cy="10" r="2.25" />
+        </svg>
+      );
+    case "company":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3.5" y="7" width="17" height="13" rx="2" />
+          <path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2M3.5 12h17M10 12v2h4v-2" />
+        </svg>
+      );
+    case "globe":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+        </svg>
+      );
+    case "layout":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="4" width="18" height="16" rx="2" />
+          <path d="M3 9h18M9 9v11" />
+        </svg>
+      );
+    case "layers":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+          <path d="m3 12 9 5 9-5M3 16l9 5 9-5" />
+        </svg>
+      );
+    case "external":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M14 4h6v6M20 4l-9 9" />
+          <path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" />
+        </svg>
+      );
+    case "check":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m5 12 4 4L19 6" />
+        </svg>
+      );
+    case "code":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14" />
+        </svg>
+      );
+    case "database":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <ellipse cx="12" cy="5" rx="8" ry="3" />
+          <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
+        </svg>
+      );
+    case "tools":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M14.5 6.5a5 5 0 0 0-6.7 6.7l-4.6 4.6a2.1 2.1 0 0 0 3 3l4.6-4.6a5 5 0 0 0 6.7-6.7l-3.1 3.1-3-3 3.1-3.1Z" />
+        </svg>
+      );
+    case "education":
+      return (
+        <svg {...sharedProps} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m2.5 9 9.5-5 9.5 5-9.5 5-9.5-5Z" />
+          <path d="M6.5 11v5c3.4 2.5 7.6 2.5 11 0v-5M21.5 9v6" />
         </svg>
       );
   }

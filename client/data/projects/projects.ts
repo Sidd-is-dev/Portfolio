@@ -14,6 +14,7 @@ export type Project = {
   url: string;
   role: string;
   period?: string;
+  category: "marketing" | "application";
   summary: string;
   tech: string[];
   metrics?: { label: string; value: string }[];
@@ -28,6 +29,7 @@ export const PROJECTS: Project[] = [
     name: "GetNorthPath",
     url: "https://getnorthpath.com",
     role: "Frontend Developer",
+    category: "marketing",
     summary:
       "An immigration guidance website with 100+ marketing and informational pages, built to be easy to navigate and easy to search.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "SEO", "Discord Webhooks"],
@@ -84,6 +86,7 @@ export const PROJECTS: Project[] = [
     name: "HiveRadar",
     url: "https://hiveradar.com",
     role: "Frontend Developer",
+    category: "marketing",
     summary:
       "A B2B marketing website for an edge data center and security product, with 32+ marketing pages, 3 legal pages, and multilingual support.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "i18n", "JSON-LD", "Discord Webhooks"],
@@ -135,6 +138,7 @@ export const PROJECTS: Project[] = [
     name: "EProcureAI",
     url: "https://eprocureai.com",
     role: "Full Stack Developer",
+    category: "application",
     summary:
       "A procurement and vendor management platform with 50+ pages and interfaces, connected to REST APIs, MongoDB, and real-time updates.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Socket.IO", "MongoDB", "REST APIs"],
@@ -189,6 +193,7 @@ export const PROJECTS: Project[] = [
     name: "vycl.ai",
     url: "https://vycl.ai",
     role: "Frontend Developer",
+    category: "marketing",
     summary:
       "A 15-page marketing website with SEO, image optimization, and Discord notifications for inbound leads.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "SEO", "Discord Webhooks"],
@@ -224,6 +229,7 @@ export const PROJECTS: Project[] = [
   name: "Zyntra AI",
   url: "https://app.aizyntra.com",
   role: "Full Stack Developer",
+  category: "application",
   summary:
     "A social media automation app that publishes content to Meta, LinkedIn, and TikTok from one place, and tracks the manual time it saves.",
   tech: [

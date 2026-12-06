@@ -3,7 +3,7 @@ export const PROFILE = {
   role: "Full Stack Developer",
   location: "Noida, India",
   phone: "+91 9984218038",
-  summary:"Full Stack Developer. I build fast, search-friendly Next.js interfaces on top of real-time and REST backends. Currently at Classy Endeavors, shipping production features across React, Next.js, and Node.js, with a focus on AI-powered retrieval.",
+  summary:"I build fast, search-friendly Next.js interfaces on top of real-time and REST backends, with a focus on AI-powered retrieval.",
   links: {
     email: "mailto:mishrasiddhant560@gmail.com",
     github: "https://github.com/Sidd-is-dev/",
