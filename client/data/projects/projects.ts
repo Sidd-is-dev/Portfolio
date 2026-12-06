@@ -18,7 +18,7 @@ export type Project = {
   tech: string[];
   metrics?: { label: string; value: string }[];
   featured?: boolean;
-  image?: string;
+  image: string;
   caseStudy: CaseStudy;
 };
 
@@ -90,7 +90,7 @@ export const PROJECTS: Project[] = [
     metrics: [
       { label: "Marketing pages", value: "32+" },
       { label: "Legal pages", value: "3" },
-      { label: "Languages", value: "English, Spanish, French + more" },
+      { label: "Languages", value: "i18n with en, es and fr" },
     ],
     featured: true,
     image: "/projects/hiveradar.png",
@@ -192,7 +192,7 @@ export const PROJECTS: Project[] = [
     metrics: [
       { label: "Pages", value: "15" },
     ],
-    image: "/projects/vycl.png",
+    image: "/projects/vycl-ai.png",
     caseStudy: {
       problem:
         "The site needed to present the product clearly, rank for relevant searches, and get inbound inquiries to the team quickly.",
@@ -212,27 +212,6 @@ export const PROJECTS: Project[] = [
       learnings: [
         "Small marketing sites benefit most from getting the basics exactly right: titles, descriptions, and clean internal links.",
       ],
-    },
-  },
-  {
-    slug: "zyntraai",
-    name: "ZyntraAI",
-    url: "[live URL]",
-    role: "[your role]",
-    period: "[month year – month year]",
-    summary: "[One sentence on what the product does and who it is for.]",
-    tech: ["[stack]"],
-    metrics: [{ label: "[metric]", value: "[value]" }],
-    caseStudy: {
-      problem: "[The problem the product solves for its users.]",
-      built: ["[Backend feature you built, with the API or service it used.]"],
-      decisions: [
-        {
-          title: "[Technical decision]",
-          detail: "[Why you chose it and what the alternative was.]",
-        },
-      ],
-      learnings: ["[What you learned building this backend.]"],
     },
   },
 ];
