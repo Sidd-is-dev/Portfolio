@@ -3,7 +3,7 @@ import LinkIcon from "@/components/LinkIcon";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-5 sm:py-20 section-spacing border-t border-border/60">
+    <section id="contact" className="py-8 sm:py-20 section-spacing border-t border-border/60">
       <div className="site-container">
         <div className="space-y-6">
           <div className="space-y-3">

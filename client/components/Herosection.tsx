@@ -1,10 +1,11 @@
 import Image from "next/image";
 import { PROFILE } from "@/data/profile";
 import LinkIcon from "@/components/LinkIcon";
+import HeroTitle from "@/components/HeroTitle";
 
 export default function HeroSection() {
   return (
-    <section className="py-5 sm:py-20">
+    <section className="py-8 sm:py-20">
       <div className="site-container items-center grid grid-cols-1 gap-10 md:grid-cols-[60%_40%] md:gap-0">
         <div className="order-2 space-y-7 md:order-1">
           <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-zinc-400">
@@ -13,12 +14,7 @@ export default function HeroSection() {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
-              {PROFILE.name}
-            </h1>
-            <p className="text-xl font-normal text-zinc-400 sm:text-2xl">
-              {PROFILE.role}
-            </p>
+            <HeroTitle name={PROFILE.name} role={PROFILE.role} />
           </div>
 
           <p className="max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
