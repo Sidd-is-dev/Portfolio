@@ -12,7 +12,7 @@ export default function Navbar() {
             href="#top"
             className="font-mono text-sm font-semibold tracking-tight text-foreground"
           >
-            siddhant<span className="text-muted">.dev</span>
+            Siddhant<span className="text-muted">.Developer</span>
           </a>
 
           <ul className="hidden items-center gap-7 text-sm text-muted md:flex">
