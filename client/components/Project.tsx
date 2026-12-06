@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PROJECTS } from "@/data/projects";
 
 export default function Projects() {
@@ -15,42 +16,37 @@ export default function Projects() {
 
         <div className="space-y-4">
           {PROJECTS.map((project) => (
-            <article
-              key={project.name}
-              className="group rounded-lg border border-white/10 bg-zinc-900/40 p-6 transition-colors hover:border-white/20"
+            <Link
+              key={project.slug}
+              href={`/projects/${project.slug}`}
+              className="group block rounded-lg border border-white/10 bg-zinc-900/40 p-6 transition-colors hover:border-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-400"
             >
-              <div className="space-y-4">
-                <div className="flex items-start justify-between gap-3">
-                  <h3 className="text-xl text-foreground">{project.name}</h3>
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex shrink-0 items-center gap-1 font-mono text-xs text-zinc-400 transition-colors hover:text-zinc-50"
-                  >
-                    <span>{project.displayUrl}</span>
-                    <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
-                      <path d="M5.5 14.5l9-9m-7 0h7v7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </a>
+              <article>
+                <div className="space-y-4">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="text-xl text-foreground">{project.name}</h3>
+                    <span className="shrink-0 font-mono text-xs text-zinc-500 transition-colors group-hover:text-zinc-200">
+                      View project
+                    </span>
+                  </div>
+
+                  <p className="max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+                    {project.summary}
+                  </p>
                 </div>
 
-                <p className="max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">
-                  {project.highlights.slice(0, 2).join(" ")}
-                </p>
-              </div>
-
-              <div className="mt-6 flex flex-wrap gap-2 border-t border-border/70 pt-4">
-                {project.tech.map((tag) => (
-                  <span
-                    key={tag}
-                    className="rounded-md border border-white/10 px-2 py-0.5 font-mono text-xs text-zinc-400"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </article>
+                <div className="mt-6 flex flex-wrap gap-2 border-t border-border/70 pt-4">
+                  {project.tech.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-md border border-white/10 px-2 py-0.5 font-mono text-xs text-zinc-400"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </article>
+            </Link>
           ))}
         </div>
       </div>
